@@ -1,10 +1,4 @@
-<h1 align="center">Juan Pablo Aguillón Ramírez</h1>
-
-<p align="center">
-  Estudiante de Ingeniería de Software · Practicante de Desarrollo en Evalúa<br>
-  Bogotá, Colombia
-</p>
-
+<p align="center"><img src="./banner.svg" width="100%" alt="Juan Pablo Aguillón Ramírez — Estudiante de Ingeniería de Software · Practicante de Desarrollo"></p>
 <p align="center">
   <a href="https://juanaguillon.com"><img src="https://img.shields.io/badge/Portafolio-7ee787?style=for-the-badge&logo=googlechrome&logoColor=0d1117" alt="Portafolio"></a>
   <a href="https://www.linkedin.com/in/juan-pablo-aguillon-ramirez-653053347/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
