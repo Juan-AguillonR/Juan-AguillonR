@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 240" width="860" height="240" role="img" aria-labelledby="t">
+<title id="t">Juan Pablo Aguillón Ramírez — Estudiante de Ingeniería de Software · Practicante de Desarrollo</title>
+<defs>
+  <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#e6edf3"/><stop offset=".55" stop-color="#e6edf3"/><stop offset="1" stop-color="#7ee787"/>
+  </linearGradient>
+  <linearGradient id="line" gradientUnits="userSpaceOnUse" x1="250" y1="0" x2="610" y2="0">
+    <stop offset="0" stop-color="#7ee787" stop-opacity="0"/><stop offset=".5" stop-color="#7ee787"/><stop offset="1" stop-color="#79c0ff" stop-opacity="0"/>
+  </linearGradient>
+  <radialGradient id="g1" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#7ee787" stop-opacity=".22"/><stop offset="1" stop-color="#7ee787" stop-opacity="0"/></radialGradient>
+  <radialGradient id="g2" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#79c0ff" stop-opacity=".18"/><stop offset="1" stop-color="#79c0ff" stop-opacity="0"/></radialGradient>
+  <clipPath id="card"><rect width="860" height="240" rx="16"/></clipPath>
+</defs>
+<style>
+  text{font-family:Inter,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+  .up{opacity:0;transform:translateY(12px);animation:up .9s cubic-bezier(.2,.7,.2,1) forwards}
+  .n{animation-delay:.2s}.s{animation-delay:.6s}.l{animation-delay:.9s}
+  .draw{stroke-dasharray:360;stroke-dashoffset:360;animation:draw 1.2s ease-out 1s forwards}
+  .o1{animation:float1 14s ease-in-out infinite alternate}
+  .o2{animation:float2 18s ease-in-out infinite alternate}
+  .dot{animation:pulse 3s ease-in-out infinite}
+  .d2{animation-delay:1s}.d3{animation-delay:2s}
+  @keyframes up{to{opacity:1;transform:none}}
+  @keyframes draw{to{stroke-dashoffset:0}}
+  @keyframes float1{to{transform:translate(70px,20px)}}
+  @keyframes float2{to{transform:translate(-80px,-15px)}}
+  @keyframes pulse{0%,100%{opacity:.25}50%{opacity:1}}
+  @media (prefers-reduced-motion:reduce){.up{opacity:1;transform:none;animation:none}.draw{stroke-dashoffset:0;animation:none}.o1,.o2,.dot{animation:none}}
+</style>
+<g clip-path="url(#card)">
+  <rect width="860" height="240" fill="#0d1117"/>
+  <circle class="o1" cx="140" cy="40" r="220" fill="url(#g1)"/>
+  <circle class="o2" cx="760" cy="230" r="240" fill="url(#g2)"/>
+  <text class="up n" x="430" y="112" text-anchor="middle" font-size="44" font-weight="700" letter-spacing="-1" fill="url(#name)">Juan Pablo Aguillón Ramírez</text>
+  <path class="draw" d="M250 138 H610" stroke="url(#line)" stroke-width="2" stroke-linecap="round" fill="none"/>
+  <text class="up s" x="430" y="172" text-anchor="middle" font-size="18" fill="#8b949e">Estudiante de Ingeniería de Software · Practicante de Desarrollo</text>
+  <g class="up l" font-size="14" fill="#8b949e" text-anchor="middle">
+    <circle class="dot" cx="314" cy="201" r="3.5" fill="#7ee787"/>
+    <text x="440" y="206">Bogotá, Colombia · juanaguillon.com</text>
+  </g>
+</g>
+<rect x=".5" y=".5" width="859" height="239" rx="16" fill="none" stroke="#30363d"/>
+</svg>
