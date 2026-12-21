@@ -15,7 +15,17 @@ Me gusta construir software completo: desde el modelo de datos y la API hasta la
 ### Tecnologías
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=java,spring,html,css,js,react,unity,cs,androidstudio,linux,debian&perline=11" alt="Java, Spring, HTML, CSS, JavaScript, React, Unity, C#, Android Studio, Linux, Debian">
+  <a href="https://www.java.com/es/"><img src="https://skillicons.dev/icons?i=java" alt="Java" title="Java"></a>
+  <a href="https://spring.io/projects/spring-boot"><img src="https://skillicons.dev/icons?i=spring" alt="Spring Boot" title="Spring Boot"></a>
+  <a href="https://developer.mozilla.org/es/docs/Web/HTML"><img src="https://skillicons.dev/icons?i=html" alt="HTML5" title="HTML5"></a>
+  <a href="https://developer.mozilla.org/es/docs/Web/CSS"><img src="https://skillicons.dev/icons?i=css" alt="CSS3" title="CSS3"></a>
+  <a href="https://developer.mozilla.org/es/docs/Web/JavaScript"><img src="https://skillicons.dev/icons?i=js" alt="JavaScript" title="JavaScript"></a>
+  <a href="https://es.react.dev/"><img src="https://skillicons.dev/icons?i=react" alt="React" title="React"></a>
+  <a href="https://unity.com/es"><img src="https://skillicons.dev/icons?i=unity" alt="Unity" title="Unity"></a>
+  <a href="https://learn.microsoft.com/es-es/dotnet/csharp/"><img src="https://skillicons.dev/icons?i=cs" alt="C#" title="C#"></a>
+  <a href="https://developer.android.com/studio"><img src="https://skillicons.dev/icons?i=androidstudio" alt="Android Studio" title="Android Studio"></a>
+  <a href="https://www.kernel.org/"><img src="https://skillicons.dev/icons?i=linux" alt="Linux" title="Linux"></a>
+  <a href="https://www.debian.org/index.es.html"><img src="https://skillicons.dev/icons?i=debian" alt="Debian" title="Debian"></a>
 </p>
 
 ### Proyectos destacados
